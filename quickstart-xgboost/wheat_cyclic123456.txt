@@ -1,0 +1,459 @@
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 1 | Train MAE = 721.25 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 1 | Val MAE = 710.04 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 2 | Train MAE = 2271.56 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 2 | Val MAE = 2720.53 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 3 | Train MAE = 1480.13 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 3 | Val MAE = 1577.09 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 4 | Train MAE = 2272.68 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 4 | Val MAE = 2343.79 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 5 | Train MAE = 18118.32 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 5 | Val MAE = 17708.84 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 6 | Train MAE = 7286.60 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 6 | Val MAE = 7714.02 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 7 | Train MAE = 795.44 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 7 | Val MAE = 799.14 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 8 | Train MAE = 1670.07 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 8 | Val MAE = 2155.81 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 9 | Train MAE = 1252.95 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 9 | Val MAE = 1317.09 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 10 | Train MAE = 2085.67 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 10 | Val MAE = 2161.66 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 11 | Train MAE = 17670.76 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 11 | Val MAE = 17260.69 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 12 | Train MAE = 6561.67 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 12 | Val MAE = 6987.18 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 13 | Train MAE = 1065.39 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 13 | Val MAE = 1074.09 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 14 | Train MAE = 1125.18 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 14 | Val MAE = 1624.82 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 15 | Train MAE = 1177.92 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 15 | Val MAE = 1215.43 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 16 | Train MAE = 1973.80 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 16 | Val MAE = 2052.63 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 17 | Train MAE = 17205.80 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 17 | Val MAE = 16792.17 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 18 | Train MAE = 5953.54 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 18 | Val MAE = 6354.38 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 19 | Train MAE = 1457.78 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 19 | Val MAE = 1471.29 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 20 | Train MAE = 695.82 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 20 | Val MAE = 1139.56 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 21 | Train MAE = 1218.89 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 21 | Val MAE = 1245.33 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 22 | Train MAE = 1919.06 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 22 | Val MAE = 2006.49 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 23 | Train MAE = 16793.51 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 23 | Val MAE = 16377.79 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 24 | Train MAE = 5357.94 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 24 | Val MAE = 5735.67 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 25 | Train MAE = 1929.53 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 25 | Val MAE = 1950.43 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 26 | Train MAE = 541.34 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 26 | Val MAE = 957.94 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 27 | Train MAE = 1308.74 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 27 | Val MAE = 1327.17 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 28 | Train MAE = 1916.59 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 28 | Val MAE = 2017.78 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 29 | Train MAE = 16440.57 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 29 | Val MAE = 16023.31 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 30 | Train MAE = 4968.55 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 30 | Val MAE = 5291.82 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 31 | Train MAE = 2352.40 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 31 | Val MAE = 2376.01 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 32 | Train MAE = 573.66 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 32 | Val MAE = 969.39 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 33 | Train MAE = 1433.00 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 33 | Val MAE = 1438.58 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 34 | Train MAE = 1952.30 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 34 | Val MAE = 2054.91 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 35 | Train MAE = 16111.36 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 35 | Val MAE = 15691.59 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 36 | Train MAE = 4547.98 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 36 | Val MAE = 4856.35 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 37 | Train MAE = 2700.87 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 37 | Val MAE = 2724.99 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 38 | Train MAE = 715.05 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 38 | Val MAE = 893.84 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 39 | Train MAE = 1536.34 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 39 | Val MAE = 1537.70 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 40 | Train MAE = 2055.51 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 40 | Val MAE = 2156.39 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 41 | Train MAE = 15898.35 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 41 | Val MAE = 15476.15 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 42 | Train MAE = 4199.03 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 42 | Val MAE = 4495.57 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 43 | Train MAE = 3016.83 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 43 | Val MAE = 3041.65 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 44 | Train MAE = 972.53 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 44 | Val MAE = 944.22 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 45 | Train MAE = 1664.02 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 45 | Val MAE = 1658.70 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 46 | Train MAE = 2139.00 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 46 | Val MAE = 2238.08 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 47 | Train MAE = 15672.08 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 47 | Val MAE = 15247.04 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 48 | Train MAE = 4023.09 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 48 | Val MAE = 4311.62 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 49 | Train MAE = 3260.82 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 49 | Val MAE = 3286.21 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 50 | Train MAE = 1152.37 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 50 | Val MAE = 1029.86 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 51 | Train MAE = 1782.85 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 51 | Val MAE = 1767.95 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 52 | Train MAE = 2229.03 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 52 | Val MAE = 2326.18 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 53 | Train MAE = 15479.24 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 53 | Val MAE = 15051.48 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 54 | Train MAE = 3872.91 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 54 | Val MAE = 4152.59 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 55 | Train MAE = 3468.12 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 55 | Val MAE = 3494.15 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 56 | Train MAE = 1316.25 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 56 | Val MAE = 1120.98 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 57 | Train MAE = 1892.52 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 57 | Val MAE = 1868.35 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 58 | Train MAE = 2319.83 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 58 | Val MAE = 2415.02 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 59 | Train MAE = 15313.03 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 59 | Val MAE = 14881.85 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 60 | Train MAE = 3752.60 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 60 | Val MAE = 4023.96 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 61 | Train MAE = 3648.34 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 61 | Val MAE = 3674.86 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 62 | Train MAE = 1455.32 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 62 | Val MAE = 1204.54 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 63 | Train MAE = 2006.32 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 63 | Val MAE = 1971.02 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 64 | Train MAE = 2408.36 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 64 | Val MAE = 2501.66 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 65 | Train MAE = 15168.35 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 65 | Val MAE = 14733.36 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 66 | Train MAE = 3653.19 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 66 | Val MAE = 3917.71 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 67 | Train MAE = 3806.25 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 67 | Val MAE = 3833.23 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 68 | Train MAE = 1576.08 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 68 | Val MAE = 1276.46 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 69 | Train MAE = 2098.20 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 69 | Val MAE = 2054.94 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 70 | Train MAE = 2497.57 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 70 | Val MAE = 2588.95 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 71 | Train MAE = 15054.94 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 71 | Val MAE = 14616.64 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 72 | Train MAE = 3567.96 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 72 | Val MAE = 3826.81 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 73 | Train MAE = 3925.67 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 73 | Val MAE = 3952.88 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 74 | Train MAE = 1685.93 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 74 | Val MAE = 1341.02 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 75 | Train MAE = 2187.98 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 75 | Val MAE = 2143.41 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 76 | Train MAE = 2579.30 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 76 | Val MAE = 2668.92 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 77 | Train MAE = 14950.54 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 77 | Val MAE = 14508.89 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 78 | Train MAE = 3491.47 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 78 | Val MAE = 3744.21 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 79 | Train MAE = 4036.65 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 79 | Val MAE = 4064.05 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 80 | Train MAE = 1790.37 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 80 | Val MAE = 1400.94 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 81 | Train MAE = 2277.11 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 81 | Val MAE = 2231.09 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 82 | Train MAE = 2565.11 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 82 | Val MAE = 2655.04 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 83 | Train MAE = 14868.01 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 83 | Val MAE = 14423.19 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 84 | Train MAE = 3433.92 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 84 | Val MAE = 3680.26 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 85 | Train MAE = 4124.94 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 85 | Val MAE = 4152.46 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 86 | Train MAE = 1873.23 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 86 | Val MAE = 1448.56 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 87 | Train MAE = 2348.20 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 87 | Val MAE = 2302.37 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 88 | Train MAE = 2556.49 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 88 | Val MAE = 2646.60 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 89 | Train MAE = 14804.71 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 89 | Val MAE = 14357.22 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 90 | Train MAE = 3392.47 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 90 | Val MAE = 3632.83 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 91 | Train MAE = 4192.97 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 91 | Val MAE = 4220.58 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 92 | Train MAE = 1936.88 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 92 | Val MAE = 1488.46 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 93 | Train MAE = 2404.17 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 93 | Val MAE = 2358.39 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 94 | Train MAE = 2551.67 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 94 | Val MAE = 2641.89 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 95 | Train MAE = 14759.49 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 95 | Val MAE = 14310.82 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 96 | Train MAE = 3366.42 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 96 | Val MAE = 3602.05 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 97 | Train MAE = 4240.20 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 97 | Val MAE = 4267.89 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 98 | Train MAE = 1980.87 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 98 | Val MAE = 1520.19 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 99 | Train MAE = 2443.38 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 99 | Val MAE = 2398.07 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 100 | Train MAE = 2541.11 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 100 | Val MAE = 2631.55 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 101 | Train MAE = 14724.59 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 101 | Val MAE = 14275.07 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 102 | Train MAE = 3348.29 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 102 | Val MAE = 3579.76 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 103 | Train MAE = 4276.62 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 103 | Val MAE = 4304.35 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 104 | Train MAE = 2014.65 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 104 | Val MAE = 1544.64 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 105 | Train MAE = 2472.44 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 105 | Val MAE = 2427.46 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 106 | Train MAE = 2533.30 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 106 | Val MAE = 2623.91 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 107 | Train MAE = 14698.79 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 107 | Val MAE = 14249.08 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 108 | Train MAE = 3336.97 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 108 | Val MAE = 3565.26 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 109 | Train MAE = 4303.52 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 109 | Val MAE = 4331.30 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 110 | Train MAE = 2039.45 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 110 | Val MAE = 1562.70 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 111 | Train MAE = 2493.89 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 111 | Val MAE = 2449.16 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 112 | Train MAE = 2527.53 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 112 | Val MAE = 2618.26 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 113 | Train MAE = 14679.75 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 113 | Val MAE = 14229.90 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 114 | Train MAE = 3330.51 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 114 | Val MAE = 3556.07 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 115 | Train MAE = 4323.37 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 115 | Val MAE = 4351.18 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 116 | Train MAE = 2057.62 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 116 | Val MAE = 1576.02 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 117 | Train MAE = 2509.73 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 117 | Val MAE = 2465.17 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 118 | Train MAE = 2523.28 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 118 | Val MAE = 2614.10 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 119 | Train MAE = 14665.75 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 119 | Val MAE = 14215.76 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 120 | Train MAE = 3327.58 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 120 | Val MAE = 3550.71 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 121 | Train MAE = 4338.00 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 121 | Val MAE = 4365.82 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 122 | Train MAE = 2070.88 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 122 | Val MAE = 1585.84 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 123 | Train MAE = 2521.41 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 123 | Val MAE = 2476.96 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 124 | Train MAE = 2520.14 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 124 | Val MAE = 2611.03 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 125 | Train MAE = 14655.44 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 125 | Val MAE = 14205.42 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 126 | Train MAE = 3327.44 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 126 | Val MAE = 3548.22 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 127 | Train MAE = 4348.78 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 127 | Val MAE = 4376.62 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 128 | Train MAE = 2080.54 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 128 | Val MAE = 1593.07 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 129 | Train MAE = 2530.03 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 129 | Val MAE = 2485.65 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 130 | Train MAE = 2517.84 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 130 | Val MAE = 2608.78 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 131 | Train MAE = 14647.85 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 131 | Val MAE = 14197.86 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 132 | Train MAE = 3329.03 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 132 | Val MAE = 3547.77 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 133 | Train MAE = 4356.71 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 133 | Val MAE = 4384.56 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 134 | Train MAE = 2087.54 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 134 | Val MAE = 1598.39 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 135 | Train MAE = 2536.37 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 135 | Val MAE = 2492.04 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 136 | Train MAE = 2516.14 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 136 | Val MAE = 2607.11 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 137 | Train MAE = 14642.26 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 137 | Val MAE = 14192.30 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 138 | Train MAE = 3331.97 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 138 | Val MAE = 3548.69 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 139 | Train MAE = 4362.55 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 139 | Val MAE = 4390.41 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 140 | Train MAE = 2092.59 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 140 | Val MAE = 1602.31 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 141 | Train MAE = 2541.03 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 141 | Val MAE = 2496.75 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 142 | Train MAE = 2514.89 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 142 | Val MAE = 2605.89 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 143 | Train MAE = 14638.15 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 143 | Val MAE = 14188.20 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 144 | Train MAE = 3335.68 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 144 | Val MAE = 3550.57 | n = 207
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 145 | Train MAE = 4366.85 | n = 4980
+[36m(ClientAppActor pid=133990)[0m [Client 4] Round 145 | Val MAE = 4394.72 | n = 1245
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 146 | Train MAE = 2096.20 | n = 50
+[36m(ClientAppActor pid=133990)[0m [Client 5] Round 146 | Val MAE = 1605.19 | n = 13
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 147 | Train MAE = 2544.47 | n = 3085
+[36m(ClientAppActor pid=133990)[0m [Client 0] Round 147 | Val MAE = 2500.21 | n = 772
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 148 | Train MAE = 2513.97 | n = 73
+[36m(ClientAppActor pid=133990)[0m [Client 1] Round 148 | Val MAE = 2604.99 | n = 19
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 149 | Train MAE = 14635.11 | n = 436
+[36m(ClientAppActor pid=133990)[0m [Client 3] Round 149 | Val MAE = 14185.18 | n = 109
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 150 | Train MAE = 3339.86 | n = 826
+[36m(ClientAppActor pid=133990)[0m [Client 2] Round 150 | Val MAE = 3553.08 | n = 207
+
+Training Complete. Saving final model...
+
+========================================
+   GLOBAL MODEL PERFORMANCE SUMMARY
+========================================
+Type      Train       Val
+Round                    
+1        721.25    710.04
+2       2271.56   2720.53
+3       1480.13   1577.09
+4       2272.68   2343.79
+5      18118.32  17708.84
+6       7286.60   7714.02
+7        795.44    799.14
+8       1670.07   2155.81
+9       1252.95   1317.09
+10      2085.67   2161.66
+11     17670.76  17260.69
+12      6561.67   6987.18
+13      1065.39   1074.09
+14      1125.18   1624.82
+15      1177.92   1215.43
+16      1973.80   2052.63
+17     17205.80  16792.17
+18      5953.54   6354.38
+19      1457.78   1471.29
+20       695.82   1139.56
+21      1218.89   1245.33
+22      1919.06   2006.49
+23     16793.51  16377.79
+24      5357.94   5735.67
+25      1929.53   1950.43
+26       541.34    957.94
+27      1308.74   1327.17
+28      1916.59   2017.78
+29     16440.57  16023.31
+30      4968.55   5291.82
+31      2352.40   2376.01
+32       573.66    969.39
+33      1433.00   1438.58
+34      1952.30   2054.91
+35     16111.36  15691.59
+36      4547.98   4856.35
+37      2700.87   2724.99
+38       715.05    893.84
+39      1536.34   1537.70
+40      2055.51   2156.39
+41     15898.35  15476.15
+42      4199.03   4495.57
+43      3016.83   3041.65
+44       972.53    944.22
+45      1664.02   1658.70
+46      2139.00   2238.08
+47     15672.08  15247.04
+48      4023.09   4311.62
+49      3260.82   3286.21
+50      1152.37   1029.86
+51      1782.85   1767.95
+52      2229.03   2326.18
+53     15479.24  15051.48
+54      3872.91   4152.59
+55      3468.12   3494.15
+56      1316.25   1120.98
+57      1892.52   1868.35
+58      2319.83   2415.02
+59     15313.03  14881.85
+60      3752.60   4023.96
+61      3648.34   3674.86
+62      1455.32   1204.54
+63      2006.32   1971.02
+64      2408.36   2501.66
+65     15168.35  14733.36
+66      3653.19   3917.71
+67      3806.25   3833.23
+68      1576.08   1276.46
+69      2098.20   2054.94
+70      2497.57   2588.95
+71     15054.94  14616.64
+72      3567.96   3826.81
+73      3925.67   3952.88
+74      1685.93   1341.02
+75      2187.98   2143.41
+76      2579.30   2668.92
+77     14950.54  14508.89
+78      3491.47   3744.21
+79      4036.65   4064.05
+80      1790.37   1400.94
+81      2277.11   2231.09
+82      2565.11   2655.04
+83     14868.01  14423.19
+84      3433.92   3680.26
+85      4124.94   4152.46
+86      1873.23   1448.56
+87      2348.20   2302.37
+88      2556.49   2646.60
+89     14804.71  14357.22
+90      3392.47   3632.83
+91      4192.97   4220.58
+92      1936.88   1488.46
+93      2404.17   2358.39
+94      2551.67   2641.89
+95     14759.49  14310.82
+96      3366.42   3602.05
+97      4240.20   4267.89
+98      1980.87   1520.19
+99      2443.38   2398.07
+100     2541.11   2631.55
+101    14724.59  14275.07
+102     3348.29   3579.76
+103     4276.62   4304.35
+104     2014.65   1544.64
+105     2472.44   2427.46
+106     2533.30   2623.91
+107    14698.79  14249.08
+108     3336.97   3565.26
+109     4303.52   4331.30
+110     2039.45   1562.70
+111     2493.89   2449.16
+112     2527.53   2618.26
+113    14679.75  14229.90
+114     3330.51   3556.07
+115     4323.37   4351.18
+116     2057.62   1576.02
+117     2509.73   2465.17
+118     2523.28   2614.10
+119    14665.75  14215.76
+120     3327.58   3550.71
+121     4338.00   4365.82
+122     2070.88   1585.84
+123     2521.41   2476.96
+124     2520.14   2611.03
+125    14655.44  14205.42
+126     3327.44   3548.22
+127     4348.78   4376.62
+128     2080.54   1593.07
+129     2530.03   2485.65
+130     2517.84   2608.78
+131    14647.85  14197.86
+132     3329.03   3547.77
+133     4356.71   4384.56
+134     2087.54   1598.39
+135     2536.37   2492.04
+136     2516.14   2607.11
+137    14642.26  14192.30
+138     3331.97   3548.69
+139     4362.55   4390.41
+140     2092.59   1602.31
+141     2541.03   2496.75
+142     2514.89   2605.89
+143    14638.15  14188.20
+144     3335.68   3550.57
+145     4366.85   4394.72
+146     2096.20   1605.19
+147     2544.47   2500.21
+148     2513.97   2604.99
+149    14635.11  14185.18
+150     3339.86   3553.08
+========================================
